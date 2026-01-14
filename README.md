@@ -31,7 +31,7 @@ This is powered by **vector embeddings** - converting text into arrays of number
 1. **Clone the repository**
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/mayankrsagar/semantic-search-nodejs
 cd semantic-search
 ```
 
